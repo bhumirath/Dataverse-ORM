@@ -1,0 +1,48 @@
+{
+  "name": "dataverse-orm",
+  "version": "1.0.0",
+  "description": "TypeORM-style decorator ORM for Dataverse — define tables in TypeScript, auto-provision & generate typed services",
+  "type": "module",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    },
+    "./cli": {
+      "import": "./dist/cli/index.js"
+    }
+  },
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "bin": {
+    "dataverse-orm": "./bin/dataverse-orm.js"
+  },
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@azure/msal-node": "^5.2.5",
+    "commander": "^12.0.0",
+    "fast-glob": "^3.3.0"
+  },
+  "devDependencies": {
+    "dataverse-orm": "file:",
+    "tsup": "^8.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "~5.9.3"
+  },
+  "files": [
+    "dist"
+  ],
+  "keywords": [
+    "dataverse",
+    "power-apps",
+    "orm",
+    "typescript",
+    "decorators",
+    "microsoft"
+  ]
+}
